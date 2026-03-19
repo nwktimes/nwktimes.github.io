@@ -1,2 +1,2 @@
-# nwktimes.github.io
-My technical blog and writing
+# Ultra Ethernet for Network Engineers
+Ethernet-based, Open solution for AI Scale-Out Network
